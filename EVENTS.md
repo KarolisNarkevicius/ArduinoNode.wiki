@@ -18,3 +18,12 @@
 `relay.on` -> `RELAY_[PIN]_H`
 
 `relay.off` -> `RELAY_[PIN]_L`
+
+
+###NFC
+#####Events
+
+`NFC_[CARD-ID]` -> `nfc.on('read', function(cardId))`
+
+
+
