@@ -6,10 +6,10 @@ pin is led activation pin in arduino
 this.serial is serial comunication object for comunication with arduino
     
     this.led = new LED(pin, this.serial);
-    
-    //Turn on led
+
+Turn on led
     this.led.on();
 
-    //Turn off led
+Turn off led
     this.led.off(); 
 
