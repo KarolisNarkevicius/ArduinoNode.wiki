@@ -1,4 +1,4 @@
 #LED methods
-    test
-
+    var LED = require("LED");
+adssad
 
