@@ -1,4 +1,4 @@
-#LED methods
+###LED methods
     var LED = require("../IO/LED");
 
 Initialize new led in arduino object
