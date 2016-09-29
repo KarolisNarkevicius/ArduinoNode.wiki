@@ -1,4 +1,4 @@
-###Methods
+###Initialize the led
     var LED = require("../IO/LED");
 
 Initialize new led in arduino object
@@ -6,7 +6,7 @@ Initialize new led in arduino object
 `this.serial` is serial comunication object for comunication with arduino
     
     this.led = new LED(pin, this.serial);
-
+###Methods
 Turn on led
     
     this.led.on();
