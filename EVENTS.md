@@ -1,20 +1,20 @@
 ###LED
 #####Methods
 
-`led.on` -> `LED_[PIN]_HIGH`
+`led.on` -> `LED_[PIN]_H`
 
-`led.off` -> `LED_[PIN]_LOW`
+`led.off` -> `LED_[PIN]_L`
 
 ###Button
 #####Events
 
-`BUTTON_[PIN]_HIGH` -> `button.on("pressed", function())`
+`BUTTON_[PIN]_H` -> `button.on("pressed", function())`
 
-`BUTTON_[PIN]_LOW` -> `button.on("released", function())`
+`BUTTON_[PIN]_L` -> `button.on("released", function())`
 
 ###Relay
 #####Methods
 
-`relay.on` -> `RELAY_[PIN]_HIGH`
+`relay.on` -> `RELAY_[PIN]_H`
 
-`relay.off` -> `RELAY_[PIN]_LOW`
+`relay.off` -> `RELAY_[PIN]_L`
